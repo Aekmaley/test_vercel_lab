@@ -1,5 +1,58 @@
-รุ่นที่ 1.1
-รุ่นที่ 1.2
-รุ่นที่ 1.3
-รุ่นที่ 1.4
-รุ่นที่ 1.5
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ผลงานช่างกลจิตรลดา</title>
+
+  <!-- CSS กำหนดสี ขนาด และระยะห่างของหน้าเว็บ -->
+  <style>
+    body {
+      font-family: Tahoma, sans-serif;
+      line-height: 1.7;
+      margin: 0;
+      padding: 24px;
+      background: #eef3f8;
+      color: #18324a;
+    }
+    main {
+      max-width: 560px;
+      margin: 40px auto;
+      padding: 28px;
+      background: white;
+      border-radius: 16px;
+    }
+    button {
+      padding: 10px 16px;
+      background: #174b78;
+      color: white;
+      border: 0;
+      border-radius: 8px;
+      font: inherit;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <!-- HTML แสดงข้อมูลที่ผู้ชมอ่านได้ -->
+  <main>
+    <p>โรงเรียนจิตรลดาวิชาชีพ · ทีมเฟืองเล็ก</p>
+    <h1>ลูกเต๋าฝึกตะไบ</h1>
+    <p>ชิ้นงานฝึกตะไบผิวราบและตรวจสอบขนาดด้วยเวอร์เนียร์คาลิปเปอร์</p>
+
+    <button id="show-skill" type="button">ดูทักษะที่ได้ฝึก</button>
+    <p id="skill" aria-live="polite"></p>
+    <small>รุ่นที่ 1.0</small>
+  </main>
+
+  <script>
+    // เมื่อผู้ชมกดปุ่ม ให้แสดงทักษะในย่อหน้าที่มี id="skill"
+    const button = document.getElementById("show-skill");
+    const skill = document.getElementById("skill");
+
+    button.addEventListener("click", () => {
+      skill.textContent = "ฝึกอ่านค่าเวอร์เนียร์และเปรียบเทียบขนาดจริงกับแบบงาน";
+    });
+  </script>
+</body>
+</html>
